@@ -1,24 +1,42 @@
 # ECO-SYS System Image Builder
 
-A read-only system manifest and integrity validation starter. It does not modify firmware or device settings.
+> A local starter for System Image Builder in systems, firmware, and binaries.
 
-This repository is a runnable Node.js 22 starter with a local browser UI, health endpoint, deterministic demo, tests, and CI. It uses no external services or credentials.
+## What this repository is for
 
-## Requirements
+This repository is the ECO-SYS starting point for **System Image Builder**. Its focus is checking system or firmware manifest fields without changing a device. Use it to explore the problem area, add domain rules, and validate changes locally.
 
-- Node.js 22 or newer
-- npm 10 or newer
+## What it can do today
 
-## Install and run
+The read-only demo validates a manifest name, semantic-version shape, and SHA-256 string format. It does not read or write BIOS settings, flash firmware, or verify a digest against a binary.
+
+## What you will find
+
+- `src/core.js` — tested domain helpers for the system validation demo.
+- `server.mjs` — a small Node.js HTTP server with a browser UI and JSON endpoints.
+- `public/` — the local interface and its styles.
+- `test/core.test.js` — unit and HTTP tests.
+- `docs/` — architecture and development notes.
+- `.github/workflows/ci.yml` — install, lint, build, and test checks.
+
+## What solution you get
+
+A safe validation foundation for inventory and artifact metadata, suitable for extending with signed evidence and read-only sources.
+
+The local app exposes `GET /api/health` for readiness and `GET /api/demo` for the deterministic example. The browser button runs that same example.
+
+## Run it
+
+Requirements: Node.js 22+ and npm 10+.
 
 ```sh
 npm ci
 npm run dev
 ```
 
-Open [http://127.0.0.1:4173](http://127.0.0.1:4173) and select **Run local demo**.
+Open [http://127.0.0.1:4173](http://127.0.0.1:4173).
 
-## Quality checks
+Run the checks before changing or sharing the starter:
 
 ```sh
 npm run lint
@@ -26,10 +44,10 @@ npm run build
 npm test
 ```
 
-The HTTP health check is available at `/api/health`; the deterministic sample is available at `/api/demo`.
+## Next steps
 
-## Scope and safety
+Define trusted manifest sources and verification rules; keep device-changing operations out of this starter.
 
-This is a starter, not a production implementation. The demo is local and deterministic. Security examples inspect sample configuration only. Compute examples simulate scheduling. System and firmware examples validate manifests read-only and do not write to hardware.
+## Scope
 
-See [architecture notes](docs/ARCHITECTURE.md) and [development guide](docs/DEVELOPMENT.md).
+This is a functional starter, not a production-ready platform. It uses no external services, credentials, database, or hardware. Add integrations only with explicit configuration, tests, and operational documentation.
