@@ -58,13 +58,13 @@ for related projects and shared tooling.
 </div>
 
 <!-- ECO-SYS PROFILE START -->
-## 🌐 🔍 🧩 💡 🧰 🧋 🐍 System Image Builder
+## 🌐 System Image Builder
 
-**About:** System Image Builder is an ECO-SYS project concept for Firmware, operating systems, and binaries, documented in a dedicated repository.
+**About 🔍:** System Image Builder is an ECO-SYS project concept for Firmware, 🧩 operating systems, and binaries, documented in a dedicated repository.
 
-🔗 **Website:** [https://simoouahbighalinoa.github.io/eco-system-image-builder/](https://simoouahbighalinoa.github.io/eco-system-image-builder/)
+💡 **Website:** [https://simoouahbighalinoa.github.io/eco-system-image-builder/](https://simoouahbighalinoa.github.io/eco-system-image-builder/)
 
-💻 **Contribute:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests.
+**Contribute 🧰:** Developers, researchers, educators, and community members are invited to explore, share feedback, improve documentation, and propose practical changes through issues and pull requests. 🧋
 
-✨ **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
+🐍 **Guiding values:** Open collaboration | clear documentation | reliable, useful software.
 <!-- ECO-SYS PROFILE END -->
